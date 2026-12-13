@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sparkling Clean Private Pool in Lakewood, NJ | Book by the Hour</title>
+<meta name="description" content="A heated, private 20 x 40 ft pool in Lakewood, New Jersey. Shallow end for kids, deep end to 9 ft, up to 10 guests. $92 per hour. Rated 5.0 by 23 guests.">
+<meta name="referrer" content="no-referrer">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" referrerpolicy="no-referrer">
+<style>
+:root{
+  --deep:#072b40;
+  --ink:#0d2230;
+  --aqua:#1aa6c2;
+  --aqua-soft:#8fdbe8;
+  --foam:#eef8fa;
+  --stone:#efe9de;
+  --stone-dark:#d8cfbf;
+  --float:#ffc94d;
+  --float-dark:#f2b11e;
+  --white:#ffffff;
+  --muted:#5b707d;
+  --radius:22px;
+  --shadow-far:0 40px 80px -30px rgba(7,43,64,.35);
+  --shadow-mid:0 18px 40px -18px rgba(7,43,64,.35);
+  --shadow-close:0 8px 18px -6px rgba(7,43,64,.35);
+  --ease:cubic-bezier(.22,.8,.26,1);
+  --display:'Unbounded',system-ui,sans-serif;
+  --body:'Figtree',system-ui,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:var(--body);color:var(--ink);background:var(--foam);line-height:1.6;font-size:17px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--float);outline-offset:3px;border-radius:8px}
+.wrap{width:min(1180px,92%);margin-inline:auto}
+h1,h2,h3{font-family:var(--display);line-height:1.1;letter-spacing:-.01em}
+h2{font-size:clamp(1.8rem,3.6vw,2.8rem);font-weight:700;color:var(--deep)}
+.eyebrow{display:inline-flex;align-items:center;gap:.55rem;font-weight:700;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--aqua)}
+.eyebrow::before{content:"";width:26px;height:2px;background:currentColor;border-radius:2px}
+.lead{color:var(--muted);font-size:1.08rem;max-width:56ch}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;padding:.95rem 1.5rem;border-radius:999px;font-weight:700;font-size:1rem;transition:transform .35s var(--ease),box-shadow .35s var(--ease),background .3s}
+.btn-float{background:var(--float);color:var(--ink);box-shadow:0 6px 0 var(--float-dark),var(--shadow-close)}
+.btn-float:hover{transform:translateY(-3px);box-shadow:0 9px 0 var(--float-dark),var(--shadow-mid)}
+.btn-float:active{transform:translateY(3px);box-shadow:0 2px 0 var(--float-dark)}
+.btn-ghost{border:2px solid rgba(255,255,255,.55);color:#fff;backdrop-filter:blur(6px)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);border-color:#fff}
+.btn-deep{background:var(--deep);color:#fff}
+.btn-deep:hover{background:var(--aqua);transform:translateY(-2px)}
+.btn i{transition:transform .35s var(--ease)}
+.btn:hover i.fa-arrow-right,.btn:hover i.fa-arrow-up-right-from-square{transform:translateX(3px)}
+
+/* Header */
+.nav{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .4s,box-shadow .4s,padding .4s;padding:1.1rem 0}
+.nav.scrolled{background:rgba(255,255,255,.94);backdrop-filter:blur(12px);box-shadow:0 6px 24px -14px rgba(7,43,64,.4);padding:.7rem 0}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.logo{display:flex;align-items:center;gap:.6rem;font-family:var(--display);font-weight:700;font-size:1.02rem;color:#fff;transition:color .4s}
+.logo-mark{width:38px;height:38px;border-radius:12px;background:var(--aqua);display:grid;place-items:center;color:#fff;font-size:1rem}
+.nav.scrolled .logo{color:var(--deep)}
+.nav-links{display:flex;gap:1.8rem;list-style:none}
+.nav-links a{color:rgba(255,255,255,.9);font-weight:600;font-size:.95rem;position:relative;transition:color .3s}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:-6px;width:100%;height:2px;background:var(--float);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav-links a:hover::after{transform:scaleX(1)}
+.nav.scrolled .nav-links a{color:var(--ink)}
+.nav .btn{padding:.7rem 1.15rem;font-size:.92rem}
+.burger{display:none;width:44px;height:44px;border-radius:12px;background:rgba(255,255,255,.16);color:#fff;font-size:1.15rem}
+.nav.scrolled .burger{background:var(--foam);color:var(--deep)}
+
+.mobile-menu{position:fixed;inset:0;z-index:60;background:var(--deep);color:#fff;display:flex;flex-direction:column;padding:1.4rem 6%;transform:translateY(-100%);transition:transform .5s var(--ease)}
+.mobile-menu.open{transform:none}
+.mobile-menu .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:2.5rem}
+.mobile-menu .close{width:44px;height:44px;border-radius:12px;background:rgba(255,255,255,.12);font-size:1.2rem}
+.mobile-menu a.m-link{font-family:var(--display);font-size:1.6rem;padding:.9rem 0;border-bottom:1px solid rgba(255,255,255,.12);display:flex;justify-content:space-between;align-items:center}
+.mobile-menu .btn{margin-top:auto}
+
+/* Depth gauge (scroll progress, desktop) */
+.gauge{position:fixed;left:22px;top:50%;transform:translateY(-50%);z-index:40;display:flex;align-items:center;gap:.7rem;opacity:0;pointer-events:none;transition:opacity .5s}
+.gauge.show{opacity:1}
+.gauge-track{width:6px;height:220px;border-radius:6px;background:rgba(7,43,64,.12);position:relative;overflow:hidden}
+.gauge-fill{position:absolute;inset:0 0 auto 0;height:0;background:linear-gradient(var(--aqua-soft),var(--aqua),var(--deep));border-radius:6px}
+.gauge-label{font-family:var(--display);font-size:.72rem;font-weight:700;color:var(--deep);writing-mode:vertical-rl;transform:rotate(180deg);letter-spacing:.08em}
+.gauge-ft{position:absolute;left:14px;font-size:.68rem;font-weight:700;color:var(--muted)}
+
+/* HERO: far / mid / close */
+.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;color:#fff;isolation:isolate}
+.hero-far{position:absolute;inset:0;z-index:-2;overflow:hidden;background:var(--deep)}
+.hero-far img{width:100%;height:100%;object-fit:cover;object-position:center;animation:settle 2.2s var(--ease) both}
+@keyframes settle{from{transform:scale(1.08);opacity:.4}to{transform:scale(1);opacity:1}}
+.hero-far::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,43,64,.55) 0%,rgba(7,43,64,.15) 38%,rgba(7,43,64,.55) 72%,rgba(7,43,64,.9) 100%)}
+.hero-mid{flex:1;display:flex;align-items:center;padding:8.5rem 0 3rem}
+.hero-mid .wrap{display:grid;grid-template-columns:1.25fr .85fr;gap:3rem;align-items:end}
+.badge-row{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.4rem}
+.pill{display:inline-flex;align-items:center;gap:.45rem;padding:.45rem .9rem;border-radius:999px;background:rgba(255,255,255,.16);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.25);font-size:.85rem;font-weight:600}
+.pill i{color:var(--float)}
+.hero h1{font-size:clamp(2.4rem,6vw,4.6rem);font-weight:800;margin-bottom:1.1rem;text-shadow:0 4px 30px rgba(0,0,0,.25)}
+.hero h1 em{font-style:normal;color:var(--float)}
+.hero p.sub{font-size:1.15rem;max-width:48ch;color:rgba(255,255,255,.92);margin-bottom:2rem}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:.9rem}
+
+/* close layer: booking ticket standing on the ledge */
+.ticket{background:#fff;color:var(--ink);border-radius:var(--radius);padding:1.6rem;box-shadow:var(--shadow-far);position:relative;margin-bottom:-5.2rem;z-index:3;animation:rise 1s .5s var(--ease) both}
+@keyframes rise{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+.ticket-head{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:1.1rem}
+.price{font-family:var(--display);font-size:2.3rem;font-weight:800;color:var(--deep);line-height:1}
+.price small{font-family:var(--body);font-size:.95rem;font-weight:600;color:var(--muted)}
+.rating{display:flex;align-items:center;gap:.35rem;font-weight:700;background:var(--foam);padding:.4rem .7rem;border-radius:12px;font-size:.92rem}
+.rating i{color:var(--float-dark)}
+.rating span{color:var(--muted);font-weight:500}
+.hours-label{font-weight:700;font-size:.9rem;margin-bottom:.5rem;display:flex;justify-content:space-between}
+.hours-label span{color:var(--muted);font-weight:500}
+.stepper{display:flex;align-items:center;justify-content:space-between;background:var(--foam);border-radius:16px;padding:.4rem;margin-bottom:1rem}
+.stepper button{width:44px;height:44px;border-radius:12px;background:#fff;color:var(--deep);box-shadow:var(--shadow-close);transition:transform .25s,background .25s}
+.stepper button:hover{background:var(--aqua);color:#fff;transform:scale(1.06)}
+.stepper button:disabled{opacity:.35;pointer-events:none}
+.stepper output{font-family:var(--display);font-weight:700;font-size:1.15rem;color:var(--deep)}
+.total{display:flex;justify-content:space-between;align-items:center;padding:.9rem 0;border-top:1px dashed var(--stone-dark);margin-bottom:1rem;font-weight:600}
+.total strong{font-family:var(--display);font-size:1.4rem;color:var(--deep);transition:transform .3s var(--ease)}
+.total strong.bump{transform:scale(1.12)}
+.ticket .btn{width:100%}
+.ticket-note{display:flex;align-items:center;justify-content:center;gap:.45rem;margin-top:.85rem;font-size:.84rem;color:var(--muted)}
+.ticket-note i{color:var(--aqua)}
+
+/* The ledge: stone coping everything stands on */
+.ledge{position:relative;z-index:2;background:var(--stone);box-shadow:0 -10px 30px -10px rgba(0,0,0,.35)}
+.ledge::before{content:"";position:absolute;inset:0 0 auto 0;height:14px;background:repeating-linear-gradient(90deg,var(--stone-dark) 0 2px,transparent 2px 120px),linear-gradient(var(--stone-dark),var(--stone));opacity:.8}
+.ledge .wrap{display:grid;grid-template-columns:1.25fr .85fr;gap:3rem}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem;padding:2.2rem 0 2.4rem}
+.fact{display:flex;flex-direction:column;gap:.35rem}
+.fact i{width:42px;height:42px;border-radius:12px;background:#fff;color:var(--aqua);display:grid;place-items:center;font-size:1.05rem;box-shadow:var(--shadow-close);transition:transform .35s var(--ease),background .3s,color .3s}
+.fact:hover i{transform:translateY(-4px) rotate(-6deg);background:var(--aqua);color:#fff}
+.fact b{font-family:var(--display);font-size:1.05rem;color:var(--deep)}
+.fact span{font-size:.85rem;color:var(--muted)}
+
+section{padding:6.5rem 0}
+
+/* Gallery */
+.gallery-head{display:flex;justify-content:space-between;align-items:end;gap:2rem;margin-bottom:2.4rem;flex-wrap:wrap}
+.gallery-head h2{margin-top:.6rem}
+.mosaic{display:grid;grid-template-columns:1.4fr 1fr 1fr;grid-template-rows:260px 260px;gap:1rem}
+.tile{position:relative;border-radius:var(--radius);overflow:hidden;background:var(--stone);box-shadow:var(--shadow-mid);cursor:zoom-in}
+.tile:nth-child(1){grid-row:span 2}
+.tile:nth-child(4){grid-column:span 2}
+.tile img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease)}
+.tile:hover img{transform:scale(1.06)}
+.tile figcaption{position:absolute;left:1rem;bottom:1rem;right:1rem;display:flex;justify-content:space-between;align-items:center;color:#fff;font-weight:700;font-size:.95rem;text-shadow:0 2px 10px rgba(0,0,0,.4)}
+.tile figcaption i{width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.22);backdrop-filter:blur(6px);display:grid;place-items:center;opacity:0;transform:scale(.7);transition:.35s var(--ease)}
+.tile:hover figcaption i{opacity:1;transform:none}
+.tile::after{content:"";position:absolute;inset:auto 0 0 0;height:45%;background:linear-gradient(transparent,rgba(7,43,64,.65));pointer-events:none}
+.tile figcaption{z-index:2}
+
+/* Shallow to deep: steps you stand on */
+.depth{background:#fff;position:relative;overflow:hidden}
+.depth-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:4rem;align-items:center}
+.depth-grid .lead{margin:1rem 0 2rem}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;align-items:end}
+.step{background:var(--foam);border-radius:var(--radius) var(--radius) 0 0;padding:1.4rem 1.2rem;position:relative;transition:transform .4s var(--ease),box-shadow .4s}
+.step:hover{transform:translateY(-8px);box-shadow:var(--shadow-mid)}
+.step::after{content:"";position:absolute;left:0;right:0;bottom:-14px;height:14px;background:var(--stone-dark);border-radius:0 0 8px 8px}
+.step:nth-child(1){min-height:210px;background:#dff4f8}
+.step:nth-child(2){min-height:270px;background:#b8e7f0}
+.step:nth-child(3){min-height:340px;background:var(--deep);color:#fff}
+.step .ft{font-family:var(--display);font-weight:800;font-size:1.9rem;color:var(--deep);display:block;margin-bottom:.4rem}
+.step:nth-child(3) .ft{color:var(--aqua-soft)}
+.step i{font-size:1.3rem;color:var(--aqua);margin-bottom:.8rem;display:block}
+.step:nth-child(3) i{color:var(--float)}
+.step h3{font-family:var(--body);font-size:1.02rem;font-weight:700;margin-bottom:.3rem}
+.step p{font-size:.9rem;color:var(--muted)}
+.step:nth-child(3) p{color:rgba(255,255,255,.75)}
+.depth-photo{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-far);aspect-ratio:4/3;position:relative}
+.depth-photo img{width:100%;height:100%;object-fit:cover}
+.depth-chip{position:absolute;right:1rem;bottom:1rem;background:#fff;border-radius:16px;padding:.75rem 1rem;display:flex;align-items:center;gap:.7rem;box-shadow:var(--shadow-mid);font-weight:700;font-size:.92rem}
+.depth-chip i{color:#e8613c;font-size:1.2rem}
+
+/* Amenities */
+.amen-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.6rem}
+.amen{background:#fff;border-radius:18px;padding:1.4rem;display:flex;flex-direction:column;gap:.75rem;border:1px solid rgba(7,43,64,.06);transition:transform .35s var(--ease),box-shadow .35s,border-color .35s}
+.amen:hover{transform:translateY(-6px);box-shadow:var(--shadow-mid);border-color:var(--aqua-soft)}
+.amen i{width:48px;height:48px;border-radius:14px;background:var(--foam);color:var(--aqua);display:grid;place-items:center;font-size:1.2rem;transition:background .3s,color .3s}
+.amen:hover i{background:var(--aqua);color:#fff}
+.amen h3{font-family:var(--body);font-size:1.02rem;font-weight:700;color:var(--deep)}
+.amen p{font-size:.88rem;color:var(--muted);line-height:1.5}
+
+/* How to book */
+.book{background:var(--deep);color:#fff;position:relative;overflow:hidden}
+.book::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 80% at 85% 10%,rgba(26,166,194,.35),transparent 60%);pointer-events:none}
+.book h2{color:#fff}
+.book .lead{color:rgba(255,255,255,.75)}
+.book-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center;position:relative}
+.how{list-style:none;display:grid;gap:1rem;margin-top:2rem;counter-reset:s}
+.how li{display:flex;gap:1rem;align-items:flex-start;padding:1.1rem 1.2rem;border-radius:18px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);transition:background .3s,transform .35s var(--ease)}
+.how li:hover{background:rgba(255,255,255,.11);transform:translateX(6px)}
+.how .n{flex:none;width:40px;height:40px;border-radius:12px;background:var(--float);color:var(--ink);display:grid;place-items:center;font-family:var(--display);font-weight:800}
+.how b{display:block;margin-bottom:.15rem}
+.how span{font-size:.92rem;color:rgba(255,255,255,.72)}
+.planner{background:#fff;color:var(--ink);border-radius:26px;padding:2rem;box-shadow:0 40px 80px -30px rgba(0,0,0,.6)}
+.planner h3{font-size:1.25rem;color:var(--deep);margin-bottom:1.3rem}
+.field{margin-bottom:1.2rem}
+.field label{display:block;font-weight:700;font-size:.9rem;margin-bottom:.55rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{padding:.6rem 1rem;border-radius:999px;background:var(--foam);font-weight:600;font-size:.9rem;border:2px solid transparent;transition:.25s}
+.chip:hover{border-color:var(--aqua-soft)}
+.chip[aria-pressed="true"]{background:var(--deep);color:#fff}
+.range-row{display:flex;align-items:center;gap:1rem}
+input[type=range]{flex:1;accent-color:var(--aqua);height:6px}
+.range-row output{font-family:var(--display);font-weight:700;color:var(--deep);min-width:64px;text-align:right}
+.summary{background:var(--foam);border-radius:18px;padding:1.1rem 1.2rem;margin:1.4rem 0;display:grid;gap:.45rem;font-size:.95rem}
+.summary div{display:flex;justify-content:space-between}
+.summary .grand{border-top:1px dashed var(--stone-dark);padding-top:.6rem;margin-top:.2rem;font-weight:700}
+.summary .grand strong{font-family:var(--display);font-size:1.3rem;color:var(--deep)}
+.planner .btn{width:100%}
+.fine{font-size:.8rem;color:var(--muted);text-align:center;margin-top:.8rem}
+
+/* Reviews */
+.reviews-top{display:grid;grid-template-columns:auto 1fr;gap:3rem;align-items:center;margin-bottom:2.8rem}
+.score{background:#fff;border-radius:26px;padding:1.6rem 2rem;text-align:center;box-shadow:var(--shadow-mid)}
+.score b{font-family:var(--display);font-size:3.2rem;color:var(--deep);line-height:1;display:block}
+.stars{color:var(--float-dark);letter-spacing:2px;margin:.4rem 0}
+.score span{font-size:.88rem;color:var(--muted)}
+.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.rev{background:#fff;border-radius:20px;padding:1.5rem;border:1px solid rgba(7,43,64,.06);display:flex;flex-direction:column;gap:1rem;transition:transform .35s var(--ease),box-shadow .35s}
+.rev:hover{transform:translateY(-5px);box-shadow:var(--shadow-mid)}
+.rev:nth-child(1){grid-column:span 2;background:var(--aqua);color:#fff}
+.rev:nth-child(1) p{font-size:1.25rem;font-family:var(--display);font-weight:500;line-height:1.4}
+.rev:nth-child(1) .who small,.rev:nth-child(1) .quote{color:rgba(255,255,255,.8)}
+.rev .quote{color:var(--aqua-soft);font-size:1.5rem}
+.rev p{flex:1}
+.who{display:flex;align-items:center;gap:.7rem}
+.avatar{width:42px;height:42px;border-radius:50%;background:var(--deep);color:#fff;display:grid;place-items:center;font-weight:700}
+.rev:nth-child(1) .avatar{background:#fff;color:var(--aqua)}
+.who b{display:block;line-height:1.2}
+.who small{color:var(--muted)}
+
+/* Good to know + host */
+.know{background:#fff}
+.know-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:3rem;align-items:start}
+.rules{display:grid;gap:.8rem;margin-top:2rem}
+.rule{display:flex;gap:1rem;align-items:center;padding:1rem 1.2rem;border-radius:16px;background:var(--foam);transition:transform .3s var(--ease)}
+.rule:hover{transform:translateX(5px)}
+.rule i{flex:none;width:42px;height:42px;border-radius:12px;background:#fff;color:var(--aqua);display:grid;place-items:center}
+.rule i.no{color:#e8613c}
+.rule b{display:block;font-size:.98rem}
+.rule span{font-size:.88rem;color:var(--muted)}
+.host{background:var(--stone);border-radius:28px;padding:2rem;position:relative;box-shadow:var(--shadow-mid)}
+.host-top{display:flex;gap:1.1rem;align-items:center;margin-bottom:1.4rem}
+.host-avatar{width:76px;height:76px;border-radius:22px;background:var(--deep);color:#fff;display:grid;place-items:center;font-family:var(--display);font-size:1.8rem;font-weight:800;position:relative;flex:none}
+.host-avatar .tick{position:absolute;right:-6px;bottom:-6px;width:28px;height:28px;border-radius:50%;background:var(--aqua);border:3px solid var(--stone);display:grid;place-items:center;font-size:.7rem}
+.host-top h3{font-size:1.4rem;color:var(--deep)}
+.host-top small{color:var(--muted);font-weight:600}
+.host-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-bottom:1.4rem}
+.host-stats div{background:#fff;border-radius:14px;padding:.8rem;text-align:center}
+.host-stats b{font-family:var(--display);color:var(--deep);display:block;font-size:1.05rem}
+.host-stats span{font-size:.78rem;color:var(--muted)}
+.host p{color:var(--muted);margin-bottom:1.4rem}
+.host .btn{width:100%}
+
+/* Final CTA */
+.final{padding:0 0 6.5rem}
+.final-card{position:relative;border-radius:32px;overflow:hidden;min-height:380px;display:grid;grid-template-columns:1fr 1fr;box-shadow:var(--shadow-far);background:var(--deep)}
+.final-card img{width:100%;height:100%;object-fit:cover}
+.final-copy{padding:3rem;color:#fff;display:flex;flex-direction:column;justify-content:center;gap:1.2rem}
+.final-copy h2{color:#fff}
+.final-copy p{color:rgba(255,255,255,.78)}
+.final-copy .hero-ctas{margin-top:.4rem}
+
+/* Footer */
+footer{background:var(--ink);color:rgba(255,255,255,.75);padding:4rem 0 1.6rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2.5rem;padding-bottom:2.5rem;border-bottom:1px solid rgba(255,255,255,.1)}
+footer .logo{margin-bottom:1rem}
+footer h4{color:#fff;font-size:.95rem;margin-bottom:1rem}
+footer ul{list-style:none;display:grid;gap:.6rem}
+footer ul a,footer ul li{display:flex;align-items:center;gap:.6rem;font-size:.93rem;transition:color .3s}
+footer ul a:hover{color:var(--float)}
+footer ul i{color:var(--aqua);width:16px}
+.copy{text-align:center;padding-top:1.6rem;font-size:.85rem}
+
+/* Mobile sticky book bar */
+.sticky-bar{position:fixed;left:0;right:0;bottom:0;z-index:45;background:#fff;box-shadow:0 -10px 30px -12px rgba(7,43,64,.35);padding:.8rem 5%;display:none;align-items:center;justify-content:space-between;gap:1rem;transform:translateY(110%);transition:transform .45s var(--ease)}
+.sticky-bar.show{transform:none}
+.sticky-bar b{font-family:var(--display);color:var(--deep);font-size:1.2rem}
+.sticky-bar small{display:block;color:var(--muted);font-size:.8rem}
+.sticky-bar .btn{padding:.8rem 1.2rem}
+
+/* Lightbox */
+.lightbox{position:fixed;inset:0;z-index:80;background:rgba(5,22,33,.94);display:grid;place-items:center;opacity:0;pointer-events:none;transition:opacity .4s}
+.lightbox.open{opacity:1;pointer-events:auto}
+.lightbox img{max-width:min(1100px,90vw);max-height:80vh;border-radius:18px;transform:scale(.94);transition:transform .45s var(--ease)}
+.lightbox.open img{transform:none}
+.lb-btn{position:absolute;width:52px;height:52px;border-radius:50%;background:rgba(255,255,255,.12);color:#fff;font-size:1.1rem;transition:background .3s}
+.lb-btn:hover{background:var(--aqua)}
+.lb-close{top:22px;right:22px}
+.lb-prev{left:22px;top:50%;transform:translateY(-50%)}
+.lb-next{right:22px;top:50%;transform:translateY(-50%)}
+.lb-count{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);color:#fff;font-weight:600;font-size:.92rem}
+
+/* Reveal */
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+
+/* Responsive */
+@media (max-width:1080px){
+  .amen-grid{grid-template-columns:repeat(2,1fr)}
+  .gauge{display:none}
+}
+@media (max-width:960px){
+  .nav-links,.nav .btn{display:none}
+  .burger{display:grid;place-items:center}
+  .hero-mid .wrap,.ledge .wrap{grid-template-columns:1fr}
+  .hero-mid{padding:7.5rem 0 2rem}
+  .ticket{margin-bottom:0;max-width:460px}
+  .ledge{margin-top:0}
+  .ledge .wrap > div:last-child{display:none}
+  .facts{grid-template-columns:repeat(2,1fr);gap:1.4rem}
+  .depth-grid,.book-grid,.know-grid{grid-template-columns:1fr;gap:2.6rem}
+  .mosaic{grid-template-columns:1fr 1fr;grid-template-rows:260px 200px 200px}
+  .tile:nth-child(1){grid-column:span 2;grid-row:auto}
+  .tile:nth-child(4){grid-column:span 2}
+  .reviews-top{grid-template-columns:1fr;gap:1.6rem}
+  .score{justify-self:start}
+  .rev-grid{grid-template-columns:1fr 1fr}
+  .final-card{grid-template-columns:1fr}
+  .final-card img{height:260px}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .foot-grid > div:first-child{grid-column:span 2}
+  .sticky-bar{display:flex}
+  body{padding-bottom:74px}
+}
+@media (max-width:600px){
+  body{font-size:16px}
+  section{padding:4.5rem 0}
+  .hero-ctas .btn{flex:1;padding:.9rem 1rem;font-size:.95rem;white-space:nowrap}
+  .mosaic{grid-template-columns:1fr;grid-template-rows:none;grid-auto-rows:230px}
+  .tile:nth-child(n){grid-column:auto;grid-row:auto}
+  .steps{gap:.55rem}
+  .step{padding:1rem .8rem}
+  .step .ft{font-size:1.4rem}
+  .step:nth-child(1){min-height:200px}.step:nth-child(2){min-height:250px}.step:nth-child(3){min-height:300px}
+  .amen-grid,.rev-grid{grid-template-columns:1fr}
+  .rev:nth-child(1){grid-column:auto}
+  .rev:nth-child(1) p{font-size:1.08rem}
+  .planner,.host{padding:1.4rem}
+  .final-copy{padding:2rem 1.5rem}
+  .foot-grid{grid-template-columns:1fr}
+  .foot-grid > div:first-child{grid-column:auto}
+  .lb-prev,.lb-next{top:auto;bottom:16px;transform:none}
+  .lb-count{bottom:32px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<!-- Header -->
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a href="#top" class="logo" aria-label="Lakewood Private Pool home"><span class="logo-mark"><i class="fa-solid fa-water-ladder"></i></span>Lakewood Pool</a>
+    <ul class="nav-links">
+      <li><a href="#photos">Photos</a></li>
+      <li><a href="#pool">The Pool</a></li>
+      <li><a href="#amenities">Amenities</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#know">Good to Know</a></li>
+    </ul>
+    <a href="#book" class="btn btn-float">Book Now <i class="fa-solid fa-arrow-right"></i></a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+  </div>
+</header>
+
+<nav class="mobile-menu" id="mobileMenu" aria-label="Mobile">
+  <div class="top">
+    <span class="logo"><span class="logo-mark"><i class="fa-solid fa-water-ladder"></i></span>Lakewood Pool</span>
+    <button class="close" id="closeMenu" aria-label="Close menu"><i class="fa-solid fa-xmark"></i></button>
+  </div>
+  <a class="m-link" href="#photos">Photos <i class="fa-solid fa-arrow-right"></i></a>
+  <a class="m-link" href="#pool">The Pool <i class="fa-solid fa-arrow-right"></i></a>
+  <a class="m-link" href="#amenities">Amenities <i class="fa-solid fa-arrow-right"></i></a>
+  <a class="m-link" href="#reviews">Reviews <i class="fa-solid fa-arrow-right"></i></a>
+  <a class="m-link" href="#know">Good to Know <i class="fa-solid fa-arrow-right"></i></a>
+  <a class="btn btn-float" href="#book">Plan My Swim <i class="fa-solid fa-arrow-right"></i></a>
+</nav>
+
+<!-- Depth gauge -->
+<div class="gauge" id="gauge" aria-hidden="true">
+  <div class="gauge-track"><div class="gauge-fill" id="gaugeFill"></div></div>
+  <span class="gauge-label" id="gaugeLabel">3 FT</span>
+</div>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero" style="padding:0">
+  <div class="hero-far">
+    <img src="https://swimply.imgix.net/thumbnails/12816-220781859681623946686.jpeg?auto=format&fit=crop&w=2000&q=80" alt="Sparkling clean private pool in a secluded Lakewood backyard" referrerpolicy="no-referrer" fetchpriority="high">
+  </div>
+  <div class="hero-mid">
+    <div class="wrap">
+      <div>
+        <div class="badge-row">
+          <span class="pill"><i class="fa-solid fa-location-dot"></i> Lakewood, New Jersey</span>
+          <span class="pill"><i class="fa-solid fa-temperature-arrow-up"></i> Heated</span>
+          <span class="pill"><i class="fa-solid fa-user-shield"></i> Extremely private</span>
+        </div>
+        <h1>Your own <em>sparkling clean</em> pool, by the hour.</h1>
+        <p class="sub">A heated, secluded 20 x 40 ft pool with a gentle shallow end for the kids and a deep end for real swimming. Sunny most of the day, no crowds, no strangers.</p>
+        <div class="hero-ctas">
+          <a href="#book" class="btn btn-float"><i class="fa-regular fa-calendar-check"></i> Check Availability</a>
+          <a href="#photos" class="btn btn-ghost"><i class="fa-regular fa-images"></i> See the Pool</a>
+        </div>
+      </div>
+
+      <!-- Close layer: ticket that stands on the ledge -->
+      <aside class="ticket" aria-label="Quick price estimate">
+        <div class="ticket-head">
+          <div class="price">$92 <small>/ hour</small></div>
+          <div class="rating"><i class="fa-solid fa-star"></i> 5.0 <span>(23)</span></div>
+        </div>
+        <div class="hours-label">How long? <span>Up to 10 guests</span></div>
+        <div class="stepper">
+          <button type="button" id="hMinus" aria-label="Fewer hours"><i class="fa-solid fa-minus"></i></button>
+          <output id="hOut" aria-live="polite">2 hours</output>
+          <button type="button" id="hPlus" aria-label="More hours"><i class="fa-solid fa-plus"></i></button>
+        </div>
+        <div class="total"><span>Estimated total</span><strong id="hTotal">$184</strong></div>
+        <a class="btn btn-float" href="https://swimply.com/pooldetails/12816" target="_blank" rel="noopener">Book on Swimply <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        <p class="ticket-note"><i class="fa-solid fa-shield-heart"></i> Free cancellation up to 1 day before</p>
+      </aside>
+    </div>
+  </div>
+
+  <!-- The ledge everything stands on -->
+  <div class="ledge">
+    <div class="wrap">
+      <div class="facts">
+        <div class="fact"><i class="fa-solid fa-ruler-combined"></i><b>20 x 40 ft</b><span>Full size pool</span></div>
+        <div class="fact"><i class="fa-solid fa-arrows-up-down"></i><b>3 to 9 ft</b><span>Shallow to deep</span></div>
+        <div class="fact"><i class="fa-solid fa-users"></i><b>10 guests</b><span>All ages welcome</span></div>
+        <div class="fact"><i class="fa-solid fa-bolt"></i><b>&lt; 1 hour</b><span>Host reply time</span></div>
+      </div>
+      <div></div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="photos">
+  <div class="wrap">
+    <div class="gallery-head reveal">
+      <div>
+        <span class="eyebrow">Take a look</span>
+        <h2>Clear water, open sky.</h2>
+      </div>
+      <p class="lead">Tap any photo to see it full size.</p>
+    </div>
+    <div class="mosaic" id="mosaic">
+      <figure class="tile reveal" data-i="0"><img loading="lazy" referrerpolicy="no-referrer" src="https://swimply.imgix.net/thumbnails/12816-220781859681623946686.jpeg?auto=format&fit=crop&w=1200&q=75" alt="The full pool on a sunny day"><figcaption>The whole pool <i class="fa-solid fa-expand"></i></figcaption></figure>
+      <figure class="tile reveal d1" data-i="1"><img loading="lazy" referrerpolicy="no-referrer" src="https://swimply.imgix.net/thumbnails/6A5gIkrir27iQkdnueovPIQFO98fntDUAosOZ4HV.jpg?auto=format&fit=crop&w=900&q=75" alt="Pool and private backyard"><figcaption>Private backyard <i class="fa-solid fa-expand"></i></figcaption></figure>
+      <figure class="tile reveal d2" data-i="2"><img loading="lazy" referrerpolicy="no-referrer" src="https://swimply.imgix.net/thumbnails/12816-019498277361623644666.jpeg?auto=format&fit=crop&w=900&q=75" alt="Pool water and steps"><figcaption>Easy step entry <i class="fa-solid fa-expand"></i></figcaption></figure>
+      <figure class="tile reveal d3" data-i="3"><img loading="lazy" referrerpolicy="no-referrer" src="https://swimply.imgix.net/thumbnails/12816-121190143961623946685.jpeg?auto=format&fit=crop&w=1400&q=75" alt="Another view of the pool and deck"><figcaption>Sun and shade <i class="fa-solid fa-expand"></i></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- SHALLOW TO DEEP -->
+<section class="depth" id="pool">
+  <div class="wrap depth-grid">
+    <div class="reveal">
+      <span class="eyebrow">Shallow to deep</span>
+      <h2>Room for little splashers and real swimmers.</h2>
+      <p class="lead">The pool slopes gently from a kid friendly shallow end down to 9 feet, so the whole group finds their spot.</p>
+      <div class="steps">
+        <div class="step reveal d1"><i class="fa-solid fa-umbrella-beach"></i><span class="ft">Steps</span><h3>Shaded entry</h3><p>An umbrella sits right over the steps.</p></div>
+        <div class="step reveal d2"><i class="fa-solid fa-child-reaching"></i><span class="ft">3 ft</span><h3>Shallow end</h3><p>A nice size area for kids to play.</p></div>
+        <div class="step reveal d3"><i class="fa-solid fa-person-swimming"></i><span class="ft">9 ft</span><h3>Deep end</h3><p>Plenty of depth for adult swimmers.</p></div>
+      </div>
+    </div>
+    <div class="depth-photo reveal d2">
+      <img loading="lazy" referrerpolicy="no-referrer" src="https://swimply.imgix.net/thumbnails/12816-019498277361623644666.jpeg?auto=format&fit=crop&w=1200&q=75" alt="Close view of the pool water">
+      <div class="depth-chip"><i class="fa-solid fa-temperature-half"></i> Heated for comfort</div>
+    </div>
+  </div>
+</section>
+
+<!-- AMENITIES -->
+<section id="amenities">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="eyebrow">Included with every booking</span>
+      <h2>Everything you need to relax.</h2>
+    </div>
+    <div class="amen-grid">
+      <div class="amen reveal"><i class="fa-solid fa-temperature-arrow-up"></i><h3>Heated pool</h3><p>Warm, comfortable water so you can stay in longer.</p></div>
+      <div class="amen reveal d1"><i class="fa-solid fa-sun"></i><h3>Great sunlight</h3><p>Sunny most of the day, perfect for tanning.</p></div>
+      <div class="amen reveal d2"><i class="fa-solid fa-umbrella"></i><h3>Shaded area</h3><p>Umbrella and shade when you need a break.</p></div>
+      <div class="amen reveal d3"><i class="fa-solid fa-life-ring"></i><h3>Toys and floaters</h3><p>Pool toys and floats ready for the kids.</p></div>
+      <div class="amen reveal"><i class="fa-solid fa-chair"></i><h3>Chairs</h3><p>Poolside seating for your whole group.</p></div>
+      <div class="amen reveal d1"><i class="fa-solid fa-restroom"></i><h3>Private restroom</h3><p>A dedicated portable restroom right by the pool.</p></div>
+      <div class="amen reveal d2"><i class="fa-solid fa-lightbulb"></i><h3>Night lighting</h3><p>Lit up for a relaxing evening swim.</p></div>
+      <div class="amen reveal d3"><i class="fa-solid fa-square-parking"></i><h3>Parking</h3><p>On site parking for up to 2 cars.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW TO BOOK -->
+<section class="book" id="book">
+  <div class="wrap book-grid">
+    <div class="reveal">
+      <span class="eyebrow" style="color:var(--aqua-soft)">Booking is easy</span>
+      <h2>Plan your swim in three steps.</h2>
+      <p class="lead">Booking and payment happen securely on Swimply. Use the planner to get a quick estimate first.</p>
+      <ol class="how">
+        <li><span class="n">1</span><div><b>Pick your hours</b><span>Choose how long you want the pool to yourselves.</span></div></li>
+        <li><span class="n">2</span><div><b>Book on Swimply</b><span>Choose your date and time slot and pay securely.</span></div></li>
+        <li><span class="n">3</span><div><b>Show up and swim</b><span>Penina shares directions and parking info before you arrive.</span></div></li>
+      </ol>
+    </div>
+
+    <div class="planner reveal d2">
+      <h3><i class="fa-regular fa-calendar" style="color:var(--aqua)"></i> Swim planner</h3>
+      <div class="field">
+        <label>What is the occasion?</label>
+        <div class="chips" id="occasion">
+          <button type="button" class="chip" aria-pressed="true">Family swim</button>
+          <button type="button" class="chip" aria-pressed="false">Kids playdate</button>
+          <button type="button" class="chip" aria-pressed="false">Friends hangout</button>
+          <button type="button" class="chip" aria-pressed="false">Evening swim</button>
+        </div>
+      </div>
+      <div class="field">
+        <label for="guests">Guests</label>
+        <div class="range-row"><input type="range" id="guests" min="1" max="10" value="4"><output id="gOut">4</output></div>
+      </div>
+      <div class="field">
+        <label for="hours">Hours</label>
+        <div class="range-row"><input type="range" id="hours" min="1" max="8" value="2"><output id="pOut">2 hrs</output></div>
+      </div>
+      <div class="summary">
+        <div><span>$92 x <span id="sHrs">2</span> hours</span><span id="sSub">$184</span></div>
+        <div><span>Guests</span><span id="sGuests">4 of 10</span></div>
+        <div class="grand"><span>Estimated total</span><strong id="sTotal">$184</strong></div>
+      </div>
+      <a class="btn btn-float" href="https://swimply.com/pooldetails/12816" target="_blank" rel="noopener">Choose a Date on Swimply <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+      <p class="fine">Estimate only. Final price and any fees are shown on Swimply.</p>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews">
+  <div class="wrap">
+    <div class="reviews-top">
+      <div class="score reveal">
+        <b>5.0</b>
+        <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+        <span>from 23 reviews</span>
+      </div>
+      <div class="reveal d1">
+        <span class="eyebrow">Guest reviews</span>
+        <h2>Clean, private and loved by every guest.</h2>
+      </div>
+    </div>
+    <div class="rev-grid">
+      <article class="rev reveal"><i class="fa-solid fa-quote-left quote"></i><p>Beautiful, clean and heated pool. We had a wonderful time.</p><div class="who"><span class="avatar">S</span><div><b>Sarah</b><small>Verified guest</small></div></div></article>
+      <article class="rev reveal d1"><i class="fa-solid fa-quote-left quote"></i><p>Incredibly clean pool, and the host was so helpful with the neighborhood.</p><div class="who"><span class="avatar">M</span><div><b>Malki</b><small>Verified guest</small></div></div></article>
+      <article class="rev reveal"><i class="fa-solid fa-quote-left quote"></i><p>Very nice, beautiful place with a friendly host.</p><div class="who"><span class="avatar">H</span><div><b>Hershel</b><small>Verified guest</small></div></div></article>
+      <article class="rev reveal d1"><i class="fa-solid fa-quote-left quote"></i><p>Clean and private.</p><div class="who"><span class="avatar">E</span><div><b>Elya</b><small>Verified guest</small></div></div></article>
+      <article class="rev reveal d2"><i class="fa-solid fa-quote-left quote"></i><p>The space was very clean and very private. Would book again.</p><div class="who"><span class="avatar">N</span><div><b>Noah</b><small>Verified guest</small></div></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- GOOD TO KNOW + HOST -->
+<section class="know" id="know">
+  <div class="wrap know-grid">
+    <div class="reveal">
+      <span class="eyebrow">Good to know</span>
+      <h2>A few simple things before you swim.</h2>
+      <div class="rules">
+        <div class="rule"><i class="fa-solid fa-children"></i><div><b>All ages welcome</b><span>Kids love the shallow end.</span></div></div>
+        <div class="rule"><i class="fa-solid fa-paw no"></i><div><b>No pets</b><span>Please leave furry friends at home.</span></div></div>
+        <div class="rule"><i class="fa-solid fa-envelopes-bulk"></i><div><b>Keep mailboxes clear</b><span>Please do not block any mailboxes on the block.</span></div></div>
+        <div class="rule"><i class="fa-solid fa-car-side"></i><div><b>Parking for 2 cars</b><span>Carpool if your group is bigger.</span></div></div>
+        <div class="rule"><i class="fa-solid fa-calendar-xmark"></i><div><b>Free cancellation</b><span>Full refund if you cancel at least 1 day before.</span></div></div>
+        <div class="rule"><i class="fa-solid fa-music"></i><div><b>Music, alcohol and parties</b><span>Check the house rules on Swimply or message Penina before booking.</span></div></div>
+      </div>
+    </div>
+
+    <aside class="host reveal d2" aria-label="About your host">
+      <div class="host-top">
+        <div class="host-avatar">P<span class="tick"><i class="fa-solid fa-check"></i></span></div>
+        <div><small>Your host</small><h3>Penina</h3><small><i class="fa-solid fa-circle-check" style="color:var(--aqua)"></i> Verified host since 2021</small></div>
+      </div>
+      <div class="host-stats">
+        <div><b>5.0</b><span>Rating</span></div>
+        <div><b>23</b><span>Reviews</span></div>
+        <div><b>1 hr</b><span>Replies in</span></div>
+      </div>
+      <p>Penina keeps the pool spotless and is quick to help with directions, parking and anything you need. The space is set apart from neighbors and the main house, so your group gets real privacy.</p>
+      <a class="btn btn-deep" href="https://swimply.com/pooldetails/12816" target="_blank" rel="noopener"><i class="fa-regular fa-message"></i> Message Penina on Swimply</a>
+    </aside>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final" style="padding-top:6.5rem">
+  <div class="wrap">
+    <div class="final-card reveal">
+      <img loading="lazy" referrerpolicy="no-referrer" src="https://swimply.imgix.net/thumbnails/6A5gIkrir27iQkdnueovPIQFO98fntDUAosOZ4HV.jpg?auto=format&fit=crop&w=1200&q=75" alt="The private pool ready for guests">
+      <div class="final-copy">
+        <span class="eyebrow" style="color:var(--aqua-soft)">Ready to dive in?</span>
+        <h2>Grab your towels. The water is warm.</h2>
+        <p>$92 per hour for up to 10 guests, with free cancellation up to 1 day before.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-float" href="https://swimply.com/pooldetails/12816" target="_blank" rel="noopener">Book on Swimply <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          <a class="btn btn-ghost" href="#photos"><i class="fa-regular fa-images"></i> Photos</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <span class="logo"><span class="logo-mark"><i class="fa-solid fa-water-ladder"></i></span>Lakewood Pool</span>
+        <p style="max-width:38ch;font-size:.93rem">A heated, sparkling clean private pool for families and friends in Lakewood, New Jersey. Book by the hour.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#photos"><i class="fa-regular fa-images"></i> Photos</a></li>
+          <li><a href="#amenities"><i class="fa-solid fa-list-check"></i> Amenities</a></li>
+          <li><a href="#reviews"><i class="fa-regular fa-star"></i> Reviews</a></li>
+          <li><a href="#know"><i class="fa-solid fa-circle-info"></i> Good to Know</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Visit</h4>
+        <ul>
+          <li><i class="fa-solid fa-location-dot"></i> Lakewood, New Jersey</li>
+          <li><i class="fa-regular fa-clock"></i> Host replies within an hour</li>
+          <li><a href="https://swimply.com/pooldetails/12816" target="_blank" rel="noopener"><i class="fa-solid fa-calendar-check"></i> Book on Swimply</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">&copy; <span id="yr"></span> Lakewood Pool. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- Mobile sticky booking bar -->
+<div class="sticky-bar" id="stickyBar">
+  <div><b>$92</b> <small style="display:inline">/ hour</small><small><i class="fa-solid fa-star" style="color:var(--float-dark)"></i> 5.0 &middot; up to 10 guests</small></div>
+  <a class="btn btn-float" href="https://swimply.com/pooldetails/12816" target="_blank" rel="noopener">Book Now</a>
+</div>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <button class="lb-btn lb-close" id="lbClose" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+  <button class="lb-btn lb-prev" id="lbPrev" aria-label="Previous photo"><i class="fa-solid fa-chevron-left"></i></button>
+  <img id="lbImg" src="" alt="" referrerpolicy="no-referrer">
+  <button class="lb-btn lb-next" id="lbNext" aria-label="Next photo"><i class="fa-solid fa-chevron-right"></i></button>
+  <span class="lb-count" id="lbCount"></span>
+</div>
+
+<script>
+(() => {
+  const RATE = 92, fmt = n => '$' + n.toLocaleString();
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  // Header + gauge + sticky bar on scroll
+  const nav = document.getElementById('nav'), gauge = document.getElementById('gauge'),
+        fill = document.getElementById('gaugeFill'), gLabel = document.getElementById('gaugeLabel'),
+        bar = document.getElementById('stickyBar');
+  const onScroll = () => {
+    const y = scrollY, max = document.documentElement.scrollHeight - innerHeight;
+    const p = max > 0 ? y / max : 0;
+    nav.classList.toggle('scrolled', y > 40);
+    gauge.classList.toggle('show', y > innerHeight * .6);
+    bar.classList.toggle('show', y > innerHeight * .7);
+    fill.style.height = (p * 100) + '%';
+    gLabel.textContent = (3 + Math.round(p * 6)) + ' FT';
+  };
+  addEventListener('scroll', onScroll, {passive:true}); onScroll();
+
+  // Mobile menu
+  const menu = document.getElementById('mobileMenu'), burger = document.getElementById('burger');
+  const setMenu = open => { menu.classList.toggle('open', open); burger.setAttribute('aria-expanded', open); document.body.style.overflow = open ? 'hidden' : ''; };
+  burger.onclick = () => setMenu(true);
+  document.getElementById('closeMenu').onclick = () => setMenu(false);
+  menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+
+  // Hero ticket stepper
+  let h = 2; const out = document.getElementById('hOut'), tot = document.getElementById('hTotal'),
+        minus = document.getElementById('hMinus'), plus = document.getElementById('hPlus');
+  const renderH = () => {
+    out.textContent = h + (h === 1 ? ' hour' : ' hours');
+    tot.textContent = fmt(h * RATE);
+    tot.classList.remove('bump'); void tot.offsetWidth; tot.classList.add('bump');
+    setTimeout(() => tot.classList.remove('bump'), 250);
+    minus.disabled = h <= 1; plus.disabled = h >= 8;
+  };
+  minus.onclick = () => { h--; renderH(); }; plus.onclick = () => { h++; renderH(); }; renderH();
+
+  // Planner
+  const guests = document.getElementById('guests'), hours = document.getElementById('hours');
+  const renderP = () => {
+    const g = +guests.value, hr = +hours.value;
+    document.getElementById('gOut').textContent = g;
+    document.getElementById('pOut').textContent = hr + (hr === 1 ? ' hr' : ' hrs');
+    document.getElementById('sHrs').textContent = hr;
+    document.getElementById('sSub').textContent = fmt(hr * RATE);
+    document.getElementById('sGuests').textContent = g + ' of 10';
+    document.getElementById('sTotal').textContent = fmt(hr * RATE);
+  };
+  guests.oninput = hours.oninput = renderP; renderP();
+  document.querySelectorAll('#occasion .chip').forEach(c => c.onclick = () => {
+    document.querySelectorAll('#occasion .chip').forEach(x => x.setAttribute('aria-pressed', 'false'));
+    c.setAttribute('aria-pressed', 'true');
+  });
+
+  // Reveal on scroll
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold:.14});
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+  // Lightbox
+  const tiles = [...document.querySelectorAll('#mosaic .tile')];
+  const srcs = tiles.map(t => t.querySelector('img').src.replace(/w=\d+/, 'w=1800'));
+  const alts = tiles.map(t => t.querySelector('img').alt);
+  const lb = document.getElementById('lightbox'), lbImg = document.getElementById('lbImg'), lbCount = document.getElementById('lbCount');
+  let idx = 0, lastFocus;
+  const show = i => { idx = (i + srcs.length) % srcs.length; lbImg.src = srcs[idx]; lbImg.alt = alts[idx]; lbCount.textContent = (idx + 1) + ' / ' + srcs.length; };
+  const open = i => { lastFocus = document.activeElement; show(i); lb.classList.add('open'); document.body.style.overflow = 'hidden'; document.getElementById('lbClose').focus(); };
+  const close = () => { lb.classList.remove('open'); document.body.style.overflow = ''; lastFocus && lastFocus.focus(); };
+  tiles.forEach((t, i) => { t.tabIndex = 0; t.setAttribute('role', 'button'); t.onclick = () => open(i); t.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(i); } }; });
+  document.getElementById('lbClose').onclick = close;
+  document.getElementById('lbPrev').onclick = () => show(idx - 1);
+  document.getElementById('lbNext').onclick = () => show(idx + 1);
+  lb.onclick = e => { if (e.target === lb) close(); };
+  addEventListener('keydown', e => {
+    if (!lb.classList.contains('open')) { if (e.key === 'Escape') setMenu(false); return; }
+    if (e.key === 'Escape') close(); if (e.key === 'ArrowLeft') show(idx - 1); if (e.key === 'ArrowRight') show(idx + 1);
+  });
+  let sx = 0; lb.addEventListener('touchstart', e => sx = e.touches[0].clientX, {passive:true});
+  lb.addEventListener('touchend', e => { const dx = e.changedTouches[0].clientX - sx; if (Math.abs(dx) > 50) show(idx + (dx < 0 ? 1 : -1)); });
+})();
+</script>
+</body>
+</html>
